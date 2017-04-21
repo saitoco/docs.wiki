@@ -2,5 +2,7 @@
 
  * [サービス共通の設定](MFACommon)
    * [GitHub](MFAGitHub)
+   * [GitHub 確認事項](MFAGitHubCheck)
    * [AWS IAM](MFAAwsIam)
+   * [AWS Root](MFAAwsRoot)
    * [その他のサービス](MFAOthers)
