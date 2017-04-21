@@ -36,7 +36,7 @@ Fallback SMS number に自分の携帯の番号が表示されているかどう
 
 ![20170418130639](https://cloud.githubusercontent.com/assets/11028/25114701/9bd10608-243b-11e7-955a-2eb160d166a0.png)
 
- * `0` から始まる電話番号を入力してください。国番号 (`+81`) を考慮する必要はありません
+ * Phone Number には `0` から始まる電話番号を入力してください
  * 入力してもメッセージが送られてこない場合、携帯キャリアの制限がかかっていないかご確認ください
    * http://www.softbank.jp/mobile/support/antispam/settings/indivisual/fromoversea/
    * https://www.au.com/support/service/mobile/trouble/forestalling/mail/sms-spam/
