@@ -1,5 +1,7 @@
 # GitHub 2段階認証設定手順
 
+2段階認証の一般的な話は[こちら](https://github.com/saitoco/docs/wiki/MFACommon)を参照してください。
+
 ## 1. "Two-factor authentication" の設定画面を開く
 
 👇 右上のアイコンから Settings をクリック。
