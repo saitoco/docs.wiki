@@ -18,46 +18,7 @@ Authy は Authy 用のパスワードと電話番号から、設定のリカバ�
 
 Authy 以外のアプリ、例えば Google Authenticator を使う場合、携帯を変えたときに各サービスでリカバリ作業が発生することを覚えておいてください。
 
-## AWS IAM の2段階認証
 
-Amazon S3 にアクセスするために、一部の方に IAM (アイアム) と呼ばれるアカウントを発行しています。
-
-IAM のアカウントをお持ちの方は、かならず MFA を設定してください。他人に IAM のアカウントを奪われた場合、たとえばサイトからウィルスを配布してしまう、データを消される、偽のページを追加されて個人情報を抜かれる、といったリスクが考えられます。
-
-IAM の MFA はリカバリコードを発行しません。管理者側でリカバリできるので、あまり心配する必要はありません。パスワードがわからない、MFA が通らない、といった場合は、ご連絡ください。
-
-
-### AWS IAM のパスワードについて
-
-初回ログイン時にパスワードの設定が求められます。パスワードには、以下の制限があります。
-
-![shot 242](https://cloud.githubusercontent.com/assets/11028/17992098/6bd5064a-6b7f-11e6-9230-ed0a437d8874.png)
-
-クリティカルなアカウントなので、厳しめに設定してあります。[1 Password](https://1password.com/) のようなパスワード管理ツールを導入し、ランダムに生成したパスワードを利用されることを強くお勧めします。
-
-### AWS IAM の MFA 設定手順
-
-ID と パスワードで AWS にログインし、Identity & Access Management をクリック。
-![shot 255](https://cloud.githubusercontent.com/assets/11028/18192775/16f78128-7112-11e6-876f-6e00e2ecf861.png)
-
-ユーザ＞自分のユーザ名をクリック
-![shot 253](https://cloud.githubusercontent.com/assets/11028/18192705/8f4c3e76-7111-11e6-95f5-f2de75f78235.png)
-
-認証情報＞MFA デバイスの管理をクリック
-![shot 254](https://cloud.githubusercontent.com/assets/11028/18192706/8f4c1522-7111-11e6-908f-1f34e230a629.png)
-
-仮想 MFA デバイスを選択
-![shot 255](https://cloud.githubusercontent.com/assets/11028/18192753/ede7e430-7111-11e6-8bc3-7b5afe583ecc.png)
-
-Authy で QR コードを読み取り、表示された数字を認証コード1に入力。数字が変わるのを待って、もう1つ別の数字を認証コード2に入力。
-![shot 255](https://cloud.githubusercontent.com/assets/11028/18192704/8f0beaba-7111-11e6-88cc-1c9f30172655.png)
-
-一旦サインアウトして、
-
- * サインイン時に ID / パスワードを入力後 MFA の入力が求められること
- * 数字を入力してログインできること
-
-を確認してください。
 
 ## GitHub の2段階認証
 
