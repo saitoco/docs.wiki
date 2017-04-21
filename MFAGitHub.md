@@ -1,0 +1,37 @@
+# GitHub の 2段階認証 確認事項
+
+## 1. "Two-factor authentication" の設定画面を開く
+
+右上のアイコンから Settings をクリック。
+
+![20170418125350](https://cloud.githubusercontent.com/assets/11028/25114002/48867e24-2436-11e7-9d7e-c28d36634d85.png)
+
+Security をクリック。Two Factor Authentication をクリック。
+
+![image](https://cloud.githubusercontent.com/assets/11028/25114044/9edee4fa-2436-11e7-8036-890b87632819.png)
+
+で以下の URL が開きます。
+
+https://github.com/settings/two_factor_authentication/configure
+
+まだ 2 段階認証を設定していない場合は、[こちら](https://www.google.co.jp/#q=github+2%E6%AE%B5%E9%9A%8E%E8%AA%8D%E8%A8%BC) を参考に設定してください。アプリは特に理由がなければ Google Authenticator ではなく、[Authy](https://www.authy.com/) を使ってください。**携帯を買い換えたり、なくしたり、壊したときに、必要な作業が異なります。** スマートフォンを持っていない場合はご相談ください。
+
+## 2. リカバリコードを確認する
+
+![20170418130815](https://cloud.githubusercontent.com/assets/11028/25114309/c5b39d62-2438-11e7-83a3-bbd0576a01a6.png)
+
+View Recovery Codes をクリックして、手元に保存されているリカバリコードと一致するかどうか確認してください。
+
+もし、どこに保存したかわからない場合は、 Generate new recovery codes で再生成し、再生成した旨と日付のメモと一緒に改めて保存し直してください。紙に印刷して、紛失しない安全な場所に保管するか、1 Password 等で暗号化してクラウド上に保存してください。
+
+## 3. SMS 用の番号を確認する
+
+Fallback SMS number に自分の携帯の番号が表示されているかどうかを確認してください。
+
+表示されていない場合は、登録してください。
+
+![20170418130639](https://cloud.githubusercontent.com/assets/11028/25114701/9bd10608-243b-11e7-955a-2eb160d166a0.png)
+
+携帯に6桁の番号が送られてくるので、入力します。
+
+![20170418130708](https://cloud.githubusercontent.com/assets/11028/25114713/a9fd99a8-243b-11e7-82d2-d4578f18e316.png)
