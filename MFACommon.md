@@ -22,14 +22,14 @@ Authy 以外のアプリ、例えば Google Authenticator を使う場合、携�
 
 ## Authy の設定を確認
 
-電話番号とメールアドレスが正しく設定されているか確認してください。
+👇 電話番号とメールアドレスが正しく設定されているか確認してください。
 
 <img src="https://cloud.githubusercontent.com/assets/11028/25261550/559bec44-268d-11e7-8b7c-dcc2141c5d33.png" alt="img_3198"  width="300">
 
-バックアップをオンにしてください。
+👇 バックアップをオンにしてください。
 
 <img src="https://cloud.githubusercontent.com/assets/11028/25261549/5571caa4-268d-11e7-84f3-d44179d128f4.png" alt="img_3201"  width="300">
 
-マルチデバイスをオンにしてください。新しい携帯に引き継ぐ際に、ここにデバイスが追加されます。古い携帯、使っていないデバイスは消してください。
+👇 マルチデバイスをオンにしてください。新しい携帯に引き継ぐ際に、ここにデバイスが追加されます。古い携帯、使っていないデバイスは消してください。
 
 <img src="https://cloud.githubusercontent.com/assets/11028/25261548/55719192-268d-11e7-9cb7-a1551ca84f2c.png" alt="img_3202" width="300">
