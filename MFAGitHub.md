@@ -24,4 +24,6 @@
 
 ![20170421130528](https://cloud.githubusercontent.com/assets/11028/25262624/306002c4-2694-11e7-8020-86cfd8b01936.png)
 
-続いて、[SMS の設定](https://github.com/saitoco/docs/wiki/MFAGitHubCheck) を行います。
+続いて、[SMS の設定](https://github.com/saitoco/docs/wiki/MFAGitHubCheck) を行います。以下のページから「SMS の番号を確認する」の手順を実行してください。
+
+ * https://github.com/saitoco/docs/wiki/MFAGitHubCheck
