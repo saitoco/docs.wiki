@@ -8,10 +8,20 @@
 
 ![20170418125350](https://cloud.githubusercontent.com/assets/11028/25114002/48867e24-2436-11e7-9d7e-c28d36634d85.png)
 
-👇 Security をクリック。Two Factor Authentication をクリック。
+👇 Security をクリック。Setup two-factor authentication をクリック。
 
-![image](https://cloud.githubusercontent.com/assets/11028/25114044/9edee4fa-2436-11e7-8036-890b87632819.png)
+![20170421130124](https://cloud.githubusercontent.com/assets/11028/25262627/3085e322-2694-11e7-9537-7105998852ec.png)
 
-で以下の URL が開きます。
+👇 Setup using an app をクリック。
 
-https://github.com/settings/two_factor_authentication/configure
+![20170421130249](https://cloud.githubusercontent.com/assets/11028/25262626/308290d2-2694-11e7-9ba3-90de1f20f21c.png)
+
+👇 アプリ (Authy) で QR コードを読み込んで、6 桁の数字を入力。
+
+![20170421130436](https://cloud.githubusercontent.com/assets/11028/25262625/3077d944-2694-11e7-8305-743155d36a03.png)
+
+👇 リカバリコードが表示されるので、紙に印刷して安全な場所に保存するか、1Password 等で暗号化して Cloud 上に保存してください。
+
+![20170421130528](https://cloud.githubusercontent.com/assets/11028/25262624/306002c4-2694-11e7-8020-86cfd8b01936.png)
+
+続いて、[SMS の設定](https://github.com/saitoco/docs/wiki/MFAGitHubCheck) を行います。
