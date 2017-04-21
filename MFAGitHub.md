@@ -35,3 +35,12 @@ Fallback SMS number に自分の携帯の番号が表示されているかどう
 携帯に6桁の番号が送られてくるので、入力します。
 
 ![20170418130708](https://cloud.githubusercontent.com/assets/11028/25114713/a9fd99a8-243b-11e7-82d2-d4578f18e316.png)
+
+ * `0` から始まる電話番号を入力してください。国番号 (`+81`) を考慮する必要はありません
+ * 入力してもメッセージが送られてこない場合、携帯キャリアの制限がかかっていないかご確認ください
+   * http://www.softbank.jp/mobile/support/antispam/settings/indivisual/fromoversea/
+   * https://www.au.com/support/service/mobile/trouble/forestalling/mail/sms-spam/
+   * https://www.nttdocomo.co.jp/info/spam_mail/sms/
+   * https://www.nttdocomo.co.jp/service/sms/usage/
+     * http://blog.pg1x.com/entry/2014/09/27/224710
+
