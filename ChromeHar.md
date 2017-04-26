@@ -20,11 +20,9 @@ Open Network Tab,
 
 してください。
 
-## 3. 中国のトップページにアクセス
+## 3. 計測したいサイトにアクセス
 
-Access China Top Page.
-
- * http://www.yanmar-china.com/cn/ 
+Access the target URL.
 
 ## 4. 赤い数字が表示されたのを確認
 
