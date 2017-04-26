@@ -1,6 +1,8 @@
 # GitHub の 2段階認証 確認事項
 
-2段階認証の一般的な話は[こちら](https://github.com/saitoco/docs/wiki/MFACommon)を参照してください。
+2段階認証を設定した状態で、**携帯をなくしたり、壊したり、買い換えた場合**、二度と GitHub にログインできなくなる恐れがあります。以下の手順で、復旧できるようになります。
+
+2段階認証の一般的な話は[こちら](https://github.com/saitoco/docs/wiki/MFACommon)を参照してください。 
 
 まだ2段階認証を設定していない場合は、[こちら](https://github.com/saitoco/docs/wiki/MFAGitHub) の手順で設定してください。
 
