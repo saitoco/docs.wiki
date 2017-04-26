@@ -1,7 +1,8 @@
 # Chrome で Har ファイルを保存する手順
 
-以下も参考に。
-https://confluence.atlassian.com/kb/generating-har-files-and-analysing-web-requests-720420612.html#GeneratingHARfilesandAnalysingWebRequests-HowtogenerateaHARFile
+以下も参考。 See also:
+
+ * https://confluence.atlassian.com/kb/generating-har-files-and-analysing-web-requests-720420612.html#GeneratingHARfilesandAnalysingWebRequests-HowtogenerateaHARFile
 
 ## 1. Chrome の Developer Tools を開きます
 
