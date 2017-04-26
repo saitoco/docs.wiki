@@ -2,6 +2,8 @@
 
 2段階認証の一般的な話は[こちら](https://github.com/saitoco/docs/wiki/MFACommon)を参照してください。
 
+まだ2段階認証を設定していない場合は、[こちら](https://github.com/saitoco/docs/wiki/MFAGitHub) の手順で設定してください。
+
 ## 1. "Two-factor authentication" の設定画面を開く
 
 右上のアイコンから Settings をクリック。
