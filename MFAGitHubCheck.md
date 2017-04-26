@@ -4,6 +4,8 @@
 
 まだ2段階認証を設定していない場合は、[こちら](https://github.com/saitoco/docs/wiki/MFAGitHub) の手順で設定してください。
 
+その後、以下のご確認をお願いします。 **確認が終わるまでは、GitHub からログアウトしないでください。二度とログインできなくなる恐れがあります。**
+
 ## 1. "Two-factor authentication" の設定画面を開く
 
 右上のアイコンから Settings をクリック。
