@@ -24,8 +24,6 @@ https://github.com/settings/two_factor_authentication/configure
 
 まだ 2 段階認証を設定していない場合は、[こちら](https://www.google.co.jp/#q=github+2%E6%AE%B5%E9%9A%8E%E8%AA%8D%E8%A8%BC) を参考に設定してください。
 
-**アプリは特に理由がなければ Google Authenticator ではなく、[Authy](https://www.authy.com/) を使ってください。携帯を買い換えたり、なくしたり、壊したときに、必要な作業が異なります。** スマートフォンを持っていない場合はご相談ください。
-
 ## 2. リカバリコードを確認する
 
 ![20170418130815](https://cloud.githubusercontent.com/assets/11028/25114309/c5b39d62-2438-11e7-83a3-bbd0576a01a6.png)
