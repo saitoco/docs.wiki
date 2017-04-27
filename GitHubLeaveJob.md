@@ -33,7 +33,7 @@
 
 アカウントを削除するのは避けてください。コメントや issue は [Ghost ユーザ](https://github.com/ghost) に引き継がれますが、誰が書いたかわからなくなってしまいます。
 
-![image](https://cloud.githubusercontent.com/assets/11028/25468359/53a9f4fe-2b50-11e7-92f4-d9c283e3a508.png)
+![image](https://cloud.githubusercontent.com/assets/11028/25469467/49e30eb8-2b57-11e7-8fb9-544d982bfd8a.png)
 
  * [アカウント削除の手順](https://help.github.com/articles/deleting-your-user-account/)
 
