@@ -31,7 +31,7 @@
 
 ## 4. アカウントを消す
 
-アカウントを削除するのは避けてください。コメントや issue は [Ghost ユーザ](https://github.com/ghost) に引き継がれますが、誰が書いたかわからなくなってしまいます。
+できれば、アカウントを削除するのは避けていただくようにお願いします。コメントや issue は [Ghost ユーザ](https://github.com/ghost) に引き継がれますが、誰が書いたかわからなくなってしまいます。
 
 ![image](https://cloud.githubusercontent.com/assets/11028/25469467/49e30eb8-2b57-11e7-8fb9-544d982bfd8a.png)
 
