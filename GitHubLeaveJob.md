@@ -27,7 +27,7 @@
 
 ## 4. アカウントを消す
 
-できれば、アカウントを削除するのは避けてください。コメントや issue は Ghost ユーザに引き継がれますが、誰が書いたかはわからなくなってしまいます。
+できれば、アカウントを削除するのは避けてください。コメントや issue は [Ghost ユーザ](https://github.com/ghost) に引き継がれますが、誰が書いたかわからなくなってしまいます。
 
 https://help.github.com/articles/deleting-your-user-account/
 
