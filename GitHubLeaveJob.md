@@ -21,8 +21,6 @@
 
 (ユーザ名を変えると `@` を付けたメンションのリンクが切れてしまいますので、社名のプレフィックスを付けるのは、お勧めしません)
 
-GitHub 公式の「[退職時のベストプラクティス](https://help.github.com/articles/best-practices-for-leaving-your-company/)」も参考にしてください。
-
 ## 3. 会社のアカウントのまま残し、塩漬けにする
 
 
@@ -33,3 +31,6 @@ GitHub 公式の「[退職時のベストプラクティス](https://help.github
 
 https://help.github.com/articles/deleting-your-user-account/
 
+## 参考
+
+GitHub 公式の「[退職時のベストプラクティス](https://help.github.com/articles/best-practices-for-leaving-your-company/)」も参考にしてください。
