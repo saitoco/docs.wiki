@@ -17,6 +17,6 @@
 
  * [Har ファイルの作成 (Chrome)](ChromeHar)
 
-## その他
+## セキュリティ
 
  * [ランダムなパスワードを生成する](RandomPassword)
