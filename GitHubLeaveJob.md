@@ -31,6 +31,8 @@
 
 https://help.github.com/articles/deleting-your-user-account/
 
+![image](https://cloud.githubusercontent.com/assets/11028/25468359/53a9f4fe-2b50-11e7-92f4-d9c283e3a508.png)
+
 ## 参考
 
 GitHub 公式の「[退職時のベストプラクティス](https://help.github.com/articles/best-practices-for-leaving-your-company/)」も参考にしてください。
