@@ -9,7 +9,9 @@
 
 ## Git
 
+ * [退職時の GitHub アカウントの扱いについて](GitHubLeaveJob)
  * [Git 利用時の注意]()
+
 
 ## ブラウザ
 
