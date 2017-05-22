@@ -14,11 +14,11 @@ IAM のアカウントをお持ちの方は、かならず MFA を設定して�
 
 ![shot 242](https://cloud.githubusercontent.com/assets/11028/17992098/6bd5064a-6b7f-11e6-9230-ed0a437d8874.png)
 
-クリティカルなアカウントなので、厳しめに設定してあります。[1 Password](https://1password.com/) のようなパスワード管理ツールを導入し、ランダムに生成したパスワードを利用することをお薦めします。パスワード管理ツールの導入が難しい場合は、[こちらのページを参照](https://github.com/saitoco/docs/wiki/RandomPassword)してください。
+クリティカルなアカウントなので、厳しめに設定してあります。[1 Password](https://1password.com/) のようなパスワード管理ツールを導入し、ランダムに生成したパスワードを利用することをお薦めします。パスワード管理ツールの導入が難しい場合は、[こちらのページを参照](https://github.com/saitoco/docs/wiki/RandomPassword) してください。
 
 ### AWS IAM の MFA 設定手順
 
-最初に、(こちらのページ)[https://github.com/saitoco/docs/wiki/MFACommon]を参考に、ご自身のスマホに Authy をインストールしてください。
+最初に、[こちらのページ](https://github.com/saitoco/docs/wiki/MFACommon) を参考に、ご自身のスマホに Authy をインストールしてください。
 
 ID と パスワードで AWS にログインし、Identity & Access Management をクリック。
 ![shot 255](https://cloud.githubusercontent.com/assets/11028/18192775/16f78128-7112-11e6-876f-6e00e2ecf861.png)
