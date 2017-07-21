@@ -1,6 +1,6 @@
 # Firefox で Har ファイルを保存する手順
 
-以下も参照。
+以下もご参照ください。
 
  * https://confluence.atlassian.com/kb/generating-har-files-and-analysing-web-requests-720420612.html#GeneratingHARfilesandAnalysingWebRequests-HowtogenerateaHARFile
 
