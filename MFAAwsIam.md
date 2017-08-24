@@ -22,11 +22,13 @@ IAM のアカウントをお持ちの方は、かならず MFA を設定して�
 
 最初に、[こちらのページ](https://github.com/saitoco/docs/wiki/MFACommon) を参考に、ご自身のスマホに Authy をインストールしてください。
 
-ID と パスワードで AWS にログインし、Identity & Access Management を探してクリックしてください。
-![shot 255](https://cloud.githubusercontent.com/assets/11028/18192775/16f78128-7112-11e6-876f-6e00e2ecf861.png)
+ID と パスワードで AWS にログインします。
+
+画面左上の「サービス」をクリックし、IAM をクリックしてください。
+![image](https://user-images.githubusercontent.com/11028/29667144-4cb3d6be-8916-11e7-8d96-c3667646ac38.png)
 
 **ユーザ＞自分のユーザ名**をクリック
-![shot 253](https://cloud.githubusercontent.com/assets/11028/18192705/8f4c3e76-7111-11e6-95f5-f2de75f78235.png)
+![image](https://user-images.githubusercontent.com/11028/29667027-d078edfa-8915-11e7-9549-ed02d0420b84.png)
 
 **認証情報＞MFA デバイスの管理**をクリック
 ![image](https://user-images.githubusercontent.com/11028/27170723-e019ffe6-51e9-11e7-8dc6-ce6846f23b6a.png)
