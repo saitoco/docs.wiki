@@ -30,7 +30,7 @@ ID と パスワードで AWS にログインします。
 **ユーザ＞自分のユーザ名**をクリック
 ![image](https://user-images.githubusercontent.com/11028/29667027-d078edfa-8915-11e7-9549-ed02d0420b84.png)
 
-**認証情報＞MFA デバイスの管理**をクリック
+**認証情報＞MFA デバイスの割り当て**をクリック
 ![image](https://user-images.githubusercontent.com/11028/27170723-e019ffe6-51e9-11e7-8dc6-ce6846f23b6a.png)
 
 **仮想 MFA デバイス**を選択
