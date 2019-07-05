@@ -6,7 +6,7 @@ Please refer to [https://github.com/saitoco/docs/wiki/MFACommon] for the general
 
 Settings Click Settings from the upper right icon.
 
-![20170418125350] (https://cloud.githubusercontent.com/assets/11028/25114002/48867e24-2436-11e7-9d7e-c28d36634d85.png)
+![20170418125350](https://cloud.githubusercontent.com/assets/11028/25114002/48867e24-2436-11e7-9d7e-c28d36634d85.png)
 
 👇 Click on Security. Click on Setup two-factor authentication.
 
