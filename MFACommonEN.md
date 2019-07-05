@@ -1,35 +1,35 @@
-# MFA / 2段階認証の設定手順
+#  Setting procedure of MFA / 2-step certification 
 
-MFA は Multi Factor Authentication の略で、日本語では 2段階認証・多段階認証と呼ばれます。
+MFA stands for Multi Factor Authentication, and in Japanese it is called 2-step authentication / multi-step authentication.
 
-通常の ID とパスワードに加えて、携帯に表示される6桁の番号で認証します。携帯を持っていることが、その人本人であることの証明になります。
+In addition to the regular ID and password, it authenticates with the 6-digit number displayed on the mobile phone. Having a cell phone is proof of your identity.
 
-**携帯を買い換えたり、無くしたり、壊したりした場合、そのアカウントにログインする方法が無くなってしまいます。** これを避けるため、通常は各サービスで復旧用のコード(リカバリコード)が発行されます。リカバリコードは印刷するなどして、大事に保管しておいてください。
+**If you replace, lose, or destroy your phone, you lose the way to log in to that account.** To avoid this, each service usually issues a recovery code (recovery code). Print out the recovery code and keep it in a safe place. 
 
-## スマホに Authy をインストールする
+##  Install Authy on your smartphone
 
-MFA 用のアプリを入れます。基本的には Authy を使ってください。
+Put the app for MFA. Basically, use Authy.
 
  * https://www.authy.com/
 
-インストール手順は以下を参照。
+ The installation procedure is below. 
 
  * http://dev.classmethod.jp/cloud/aws/authy/
 
-Authy は Authy 用のパスワードと電話番号から、設定のリカバリができます。リカバリコードを使わずに設定を引き継げるので、携帯を変えた時に非常にラクです。(Authy 用のパスワードを忘れると困るので、時々忘れていないかどうかダイアログで聞かれます)
+Authy can recover settings from Authy's password and phone number. Because you can take over the settings without using the recovery code, it is very easy when you change the phone. (You will sometimes be asked in the dialog if you forgot your password for Authy, so you may not forget it from time to time)
 
-Authy 以外のアプリ、例えば Google Authenticator を使う場合、携帯を変えたときに各サービスでリカバリ作業が発生することを覚えておいてください。
+If you use apps other than Authy, such as Google Authenticator, keep in mind that each service will cause recovery when you switch phones. 
 
-## Authy の設定確認
+## Confirming Authy configuration 
 
-👇 電話番号とメールアドレスが正しく設定されているか確認してください。
+👇  Make sure that the phone number and e-mail address are set correctly. 
 
 <img src="https://cloud.githubusercontent.com/assets/11028/25261550/559bec44-268d-11e7-8b7c-dcc2141c5d33.png" alt="img_3198"  width="300">
 
-👇 バックアップをオンにしてください。
+👇 Please turn on backup. 
 
 <img src="https://cloud.githubusercontent.com/assets/11028/25261549/5571caa4-268d-11e7-84f3-d44179d128f4.png" alt="img_3201"  width="300">
 
-👇 マルチデバイスをオンにしてください。新しい携帯に引き継ぐ際に、ここにデバイスが追加されます。古い携帯、使っていないデバイスは消してください。
+👇 Turn on the multi device. The device will be added here when taking over to a new mobile. Please delete old mobile devices and unused devices.
 
 <img src="https://cloud.githubusercontent.com/assets/11028/25261548/55719192-268d-11e7-9cb7-a1551ca84f2c.png" alt="img_3202" width="300">
