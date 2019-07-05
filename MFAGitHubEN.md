@@ -1,0 +1,29 @@
+# GitHub 2-step certification setting procedure
+
+Please refer to [https://github.com/saitoco/docs/wiki/MFACommon] for the general story of 2-step authentication.
+
+## 1. Open the setting screen of "Two-factor authentication"
+
+Settings Click Settings from the upper right icon.
+
+[20170418125350] (https://cloud.githubusercontent.com/assets/11028/25114002/48867e24-2436-11e7-9d7e-c28d36634d85.png)
+
+👇 Click on Security. Click on Setup two-factor authentication.
+
+([Http://www.githubusercontent.com/assets/11028/25262627/3085e322-2694-11e7-9537-7105998852ec.png)]
+
+👇 Click on Setup using an app.
+
+[20150421130249] (https://cloud.githubusercontent.com/assets/11028/25262626/308290d2-2694-11e7-9ba3-90de1f20f21c.png)
+
+👇 Load the QR code with the app (Authy) and enter a 6 digit number.
+
+[20150421130436] (https://cloud.githubusercontent.com/assets/11028/25262625/3077d944-2694-11e7-8305-743155d36a03.png)
+
+👇 The recovery code will be displayed, so please print it on paper and save it in a safe place, or encrypt it with 1Password etc. and save it in the cloud.
+
+[20150421130528] (https://cloud.githubusercontent.com/assets/11028/25262624/306002c4-2694-11e7-8020-86cfd8b01936.png)
+
+Then, do [SMS settings] (https://github.com/saitoco/docs/wiki/MFAGitHubCheck). Please follow the steps in "Verifying SMS Number" from the following page.
+
+ * https://github.com/saitoco/docs/wiki/MFAGitHubCheck
