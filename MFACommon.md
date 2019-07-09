@@ -1,6 +1,6 @@
 # MFA / 2段階認証の設定手順
 
-[English Version](https://github.com/saitoco/docs/wiki/MFACommonEN)
+👉 [English Version](https://github.com/saitoco/docs/wiki/MFACommonEN)
 
 MFA は Multi Factor Authentication の略で、多要素認証、2段階認証などとも呼ばれます。
 
