@@ -6,9 +6,9 @@
 
 2段階認証で使用するアプリケーションなど、基本的な事柄については、[こちら](https://github.com/saitoco/docs/wiki/MFACommon)をお読みください。まだ GitHub に2段階認証を設定していない場合は、[こちら](https://github.com/saitoco/docs/wiki/MFAGitHub) の手順で設定してください。
 
+その後、以下のご確認をお願いします。
 
-
-その後、以下のご確認をお願いします。 **確認が終わるまでは、GitHub からログアウトしないでください。**
+**確認が終わるまでは、GitHub からログアウトしないでください。**
 
 ## 1. Security 設定画面を開く
 
