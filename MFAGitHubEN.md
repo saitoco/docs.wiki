@@ -24,6 +24,6 @@ Settings Click Settings from the upper right icon.
 
 ![20170421130528](https://cloud.githubusercontent.com/assets/11028/25262624/306002c4-2694-11e7-8020-86cfd8b01936.png)
 
-Then, do [SMS settings](https://github.com/saitoco/docs/wiki/MFAGitHubCheck). Please follow the steps in "Verifying SMS Number" from the following page.
+Then, do [SMS settings](https://github.com/saitoco/docs/wiki/MFAGitHubCheckEN). Please follow the steps in "Verifying SMS Number" from the following page.
 
- * https://github.com/saitoco/docs/wiki/MFAGitHubCheck
+ * https://github.com/saitoco/docs/wiki/MFAGitHubCheckEN
