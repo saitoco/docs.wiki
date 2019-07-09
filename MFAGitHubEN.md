@@ -1,4 +1,4 @@
-# GitHub Two-factor authentication setting procedure
+# GitHub two-factor authentication setting procedure
 
 At first, please read [this document](https://github.com/saitoco/docs/wiki/MFACommon) for the general story of MFA / Two-factor authentication.
 
