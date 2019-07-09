@@ -4,7 +4,7 @@ MFA stands for Multi Factor Authentication. Sometimes, it is called 2-step authe
 
 In addition to the regular ID and password, it authenticates with the 6-digit number displayed on the mobile phone. Having a cell phone is proof of your identity.
 
-**If you replace, lose, or destroy your phone, you lose the way to log in to that account.** To avoid this, each service usually issues a recovery code (recovery code). Print out the recovery code and keep it in a safe place. 
+**If you replace, lose, or destroy your phone, you lose the way to log in to that account.** To avoid this, each service usually issues a recovery code. Print out the recovery code and keep it in a safe place. 
 
 ##  Install Authy on your smartphone
 
