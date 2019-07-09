@@ -1,6 +1,6 @@
 #  Setting procedure of Multi Factor Authentication (MFA)
 
- * [Japanese version](https://github.com/saitoco/docs/wiki/MFACommon)
+👉  [Japanese version](https://github.com/saitoco/docs/wiki/MFACommon)
 
 MFA stands for Multi Factor Authentication. Sometimes, it is called 2-step authentication or multi-step authentication
 
