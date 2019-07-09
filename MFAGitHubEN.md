@@ -1,5 +1,7 @@
 # GitHub two-factor authentication setting procedure
 
+👉 [Japanese Version](https://github.com/saitoco/docs/wiki/MFAGitHub)
+
 At first, please read [this document](https://github.com/saitoco/docs/wiki/MFACommon) for the general story of MFA / Two-factor authentication.
 
 The official document is [here](https://help.github.com/en/articles/configuring-two-factor-authentication). Please follow the "TOTP mobile app" instructions.
