@@ -2,6 +2,10 @@
 
 At first, please read [this document](https://github.com/saitoco/docs/wiki/MFACommon) for the general story of MFA / Two-factor authentication.
 
+The official document is here. (TOTP mobile app)
+
+ * https://help.github.com/en/articles/configuring-two-factor-authentication
+
 ## 1. Open the setting screen of "Two-factor authentication"
 
 Settings Click Settings from the upper right icon.
