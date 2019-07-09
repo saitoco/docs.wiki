@@ -12,9 +12,9 @@ Put the app for MFA. Basically, use Authy.
 
  * https://www.authy.com/
 
- The installation procedure is below. 
+This article would be helpful.
 
- * http://dev.classmethod.jp/cloud/aws/authy/
+ * https://www.howtogeek.com/199262/authy-two-factor-authentication-made-easy/
 
 Authy can recover settings from Authy's password and phone number. Because you can take over the settings without using the recovery code, it is very easy when you change the phone. (You will sometimes be asked in the dialog if you forgot your password for Authy, so you may not forget it from time to time)
 
