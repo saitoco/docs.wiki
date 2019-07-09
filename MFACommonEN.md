@@ -12,7 +12,7 @@ In addition to the regular ID and password, it authenticates with the 6-digit nu
 
 Install Authy on your smartphone.
 
- * https://www.authy.com/
+ * https://authy.com/download/
 
 This article would be helpful.
 
