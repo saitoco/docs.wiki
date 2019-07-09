@@ -10,7 +10,7 @@ In addition to the regular ID and password, it authenticates with the 6-digit nu
 
 ##  Install Authy on your smartphone
 
-Put the app for MFA. Basically, use Authy.
+Install Authy into your mobile phone.
 
  * https://www.authy.com/
 
@@ -19,8 +19,6 @@ This article would be helpful.
  * https://www.howtogeek.com/199262/authy-two-factor-authentication-made-easy/
 
 Authy can recover settings from Authy's password and phone number. Because you can take over the settings without using the recovery code, it is very easy when you change the phone. (You will sometimes be asked in the dialog if you forgot your password for Authy, so you may not forget it from time to time)
-
-If you use apps other than Authy, such as Google Authenticator, keep in mind that each service will cause recovery when you switch phones. 
 
 ## Confirming Authy configuration 
 
