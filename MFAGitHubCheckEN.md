@@ -55,4 +55,4 @@ Now you can log in again when you lose or replace your phone.
 
 If you use Authy, you can recover from Authy's backups without using recovery code or SMS. In case of emergency, please try recovery from backup first.
 
-If for some reason you disable and re-enable 2-step verification, the recovery code changes. Please do the confirmation written on this page from the beginning again.
+If for some reason you disable and re-enable 2-step verification, the recovery code will be changed. Please do the confirmation written on this page from the beginning again.
