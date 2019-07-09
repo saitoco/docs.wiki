@@ -14,7 +14,7 @@ Install Authy on your smartphone.
 
  * https://authy.com/download/
 
-This article would be helpful.
+These articles would be helpful.
 
  * https://www.howtogeek.com/199262/authy-two-factor-authentication-made-easy/
  * https://www.wired.com/story/two-factor-authentication-apps-authy-google-authenticator/
