@@ -8,21 +8,14 @@
 
 その後、以下のご確認をお願いします。 **確認が終わるまでは、GitHub からログアウトしないでください。**
 
-## 1. "Two-factor authentication" の設定画面を開く
+## 1. Security 設定画面を開く
 
-右上のアイコンから Settings をクリック。
+以下の URL にアクセスします。
 
-![20170418125350](https://cloud.githubusercontent.com/assets/11028/25114002/48867e24-2436-11e7-9d7e-c28d36634d85.png)
+https://github.com/settings/security
 
-Security をクリック。Two Factor Authentication をクリック。
 
-![image](https://cloud.githubusercontent.com/assets/11028/25114044/9edee4fa-2436-11e7-8036-890b87632819.png)
 
-で以下の URL が開きます。
-
-https://github.com/settings/two_factor_authentication/configure
-
-まだ 2 段階認証を設定していない場合は、[こちら](https://www.google.co.jp/#q=github+2%E6%AE%B5%E9%9A%8E%E8%AA%8D%E8%A8%BC) を参考に設定してください。
 
 ## 2. リカバリコードを確認する
 
