@@ -1,6 +1,6 @@
 # GitHub's two-step certification
 
-If you lose, break, or replace your mobile phone with two-level authentication set, you will never be able to log in to GitHub again. You can avoid such a situation by following the steps below.
+If you lose, break, or renew your cell phone with two-level authentication set, you will never be able to log in to GitHub again. You can avoid such a situation by following the steps below.
 
 Please read [here](https://github.com/saitoco/docs/wiki/MFACommonEN) for basic matters such as applications used in 2-step authentication. If you have not set up two-level authentication on GitHub yet, please set it by the procedure of [here](https://github.com/saitoco/docs/wiki/MFAGitHubEN).
 
@@ -14,15 +14,15 @@ Access the following URL:
 
 https://github.com/settings/security
 
-Scroll down a bit and see Two-factor authentication.
+Scroll down a bit and see the "Two-factor authentication" part.
 
-<img alt = "image" src = "https://user-images.githubusercontent.com/11028/60861222-9f97f780-a254-11e9-8250-134f2cb3d084.png">
+<img alt="image" src="https://user-images.githubusercontent.com/11028/60861222-9f97f780-a254-11e9-8250-134f2cb3d084.png">
 
 If "Enabled" button is not displayed next to "Two-factor authentication", please read [this document](https://github.com/saitoco/docs/wiki/MFAGitHub) and set it up.
 
 ## 2. Confirm Authenticator app is Configured
 
-<img alt = "image" src = "https://user-images.githubusercontent.com/11028/60861320-fdc4da80-a254-11e9-829a-505ad70b19fa.png">
+<img alt="image" src="https://user-images.githubusercontent.com/11028/60861320-fdc4da80-a254-11e9-829a-505ad70b19fa.png">
 
 If it does not show "Configured", please read [this document](https://github.com/saitoco/docs/wiki/MFAGitHub) and set it up.
 
