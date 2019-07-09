@@ -39,7 +39,7 @@ If you do not know where you saved it, please regenerate it with Generate new re
 
 Please check if your mobile number is displayed in Fallback SMS number.
 
-<img alt = "image" src = "https://user-images.githubusercontent.com/11028/6086172-4e890300-a256-11e9-98e2-315d70ab1144.png">
+<img alt="image" src="https://user-images.githubusercontent.com/11028/6086172-4e890300-a256-11e9-98e2-315d70ab1144.png">
 
 If it is not displayed, please register.
 
