@@ -1,5 +1,7 @@
 #  Setting procedure of Multi Factor Authentication (MFA)
 
+[Japanese versiom](https://github.com/saitoco/docs/wiki/MFACommonEN)
+
 MFA stands for Multi Factor Authentication. Sometimes, it is called 2-step authentication or multi-step authentication
 
 In addition to the regular ID and password, it authenticates with the 6-digit number displayed on the mobile phone. Having a cell phone is proof of your identity.
