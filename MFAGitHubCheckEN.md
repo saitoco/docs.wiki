@@ -43,7 +43,7 @@ Please check if your mobile number is displayed in Fallback SMS number.
 
 If it is not displayed, please register.
 
-6 A 6-digit number will be sent to the phone, so enter it.
+👇 6-digit number will be sent to the phone, so enter it.
 
 ![20170418130708](https://cloud.githubusercontent.com/assets/11028/25114713/a9fd99a8-243b-11e7-82d2-d4578f18e316.png)
 
