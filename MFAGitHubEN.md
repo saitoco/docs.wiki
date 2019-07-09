@@ -6,7 +6,7 @@ The official document is [here](https://help.github.com/en/articles/configuring-
 
  * https://help.github.com/en/articles/configuring-two-factor-authentication
 
-The below is machine translated instructions. We recoomend the above official instcutions.
+The below is machine translated instructions. We recommend the above official instcutions.
 
 ---
 
