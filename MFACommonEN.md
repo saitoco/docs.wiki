@@ -10,7 +10,7 @@ In addition to the regular ID and password, it authenticates with the 6-digit nu
 
 ##  Install Authy on your smartphone
 
-Install Authy into your mobile phone.
+Install Authy on your smartphone.
 
  * https://www.authy.com/
 
