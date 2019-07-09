@@ -1,4 +1,4 @@
-#  Setting procedure of MFA / 2-step certification 
+#  Setting procedure of Multi Factor Authentication (MFA)
 
 MFA stands for Multi Factor Authentication, and in Japanese it is called 2-step authentication / multi-step authentication.
 
