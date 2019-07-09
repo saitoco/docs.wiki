@@ -1,6 +1,6 @@
-# GitHub 2-step certification setting procedure
+# GitHub Two-factor authentication setting procedure
 
-Please refer to [https://github.com/saitoco/docs/wiki/MFACommon] for the general story of 2-step authentication.
+At first, please read [this document](https://github.com/saitoco/docs/wiki/MFACommon) for the general story of MFA / Two-factor authentication.
 
 ## 1. Open the setting screen of "Two-factor authentication"
 
