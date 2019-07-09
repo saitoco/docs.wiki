@@ -17,8 +17,11 @@ Install Authy on your smartphone.
 This article would be helpful.
 
  * https://www.howtogeek.com/199262/authy-two-factor-authentication-made-easy/
+ * https://www.wired.com/story/two-factor-authentication-apps-authy-google-authenticator/
 
 Authy can recover settings from Authy's password and phone number. Because you can take over the settings without using the recovery code, it is very easy when you change the phone. (You will sometimes be asked in the dialog if you forgot your password for Authy, so you may not forget it from time to time)
+
+Please do not use Google Authenticator. It is way more difficult to keep your account than Authy.
 
 ## Confirming Authy configuration 
 
