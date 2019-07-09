@@ -1,10 +1,10 @@
 # GitHub の 2段階認証 確認事項
 
-2段階認証を設定した状態で、**携帯をなくしたり、壊したり、買い換えた場合**、二度と GitHub にログインできなくなります。以下の手順でそのような事態を避けることができます。必ず確認を行ってください。
+2段階認証を設定した状態で、**携帯をなくしたり、壊したり、買い換えた場合**、二度と GitHub にログインできなくなります。以下の手順でそのような事態を避けることができます。**必ず、今すぐ確認してください**。
 
-2段階認証で使用するアプリケーションなど、基本的な事柄については、[こちら](https://github.com/saitoco/docs/wiki/MFACommon)をお読みください。
+2段階認証で使用するアプリケーションなど、基本的な事柄については、[こちら](https://github.com/saitoco/docs/wiki/MFACommon)をお読みください。まだ GitHub に2段階認証を設定していない場合は、[こちら](https://github.com/saitoco/docs/wiki/MFAGitHub) の手順で設定してください。
 
-まだ GitHub に2段階認証を設定していない場合は、[こちら](https://github.com/saitoco/docs/wiki/MFAGitHub) の手順で設定してください。
+
 
 その後、以下のご確認をお願いします。 **確認が終わるまでは、GitHub からログアウトしないでください。**
 
@@ -14,14 +14,24 @@
 
 https://github.com/settings/security
 
+少し下にスクロールして、Two-factor authentication を見てください。
 
+<img alt="image" src="https://user-images.githubusercontent.com/11028/60861222-9f97f780-a254-11e9-8250-134f2cb3d084.png">
 
+もし、Two-factor authentication の横に Enabled と表示されていない場合は、[こちらの文書](https://github.com/saitoco/docs/wiki/MFAGitHub)を読んでセットアップを行ってください。
 
-## 2. リカバリコードを確認する
+## 2. Authenticator app が Configured になっているのを確認
 
-![20170418130815](https://cloud.githubusercontent.com/assets/11028/25114309/c5b39d62-2438-11e7-83a3-bbd0576a01a6.png)
+<img alt="image" src="https://user-images.githubusercontent.com/11028/60861320-fdc4da80-a254-11e9-829a-505ad70b19fa.png">
 
-View Recovery Codes をクリックして、手元に保存されているリカバリコードと一致するかどうか確認してください。
+Configured と表示されていない場合は、[こちらの文書](https://github.com/saitoco/docs/wiki/MFAGitHub)を読んでセットアップを行ってください。
+
+## 3. Recovery codes が保存された値と一致するのを確認
+
+Recovery Codes の横の Shows をクリックして、リカバリーコードを表示します。
+<img alt="image" src="https://user-images.githubusercontent.com/11028/60861575-dd495000-a255-11e9-83eb-eeeef4924aa8.png">
+
+表示された値が、手元に保存されている値と一致しているのを確認してください。
 
 もし、どこに保存したかわからない場合は、 Generate new recovery codes で再生成し、再生成した旨と日付のメモと一緒に改めて保存し直してください。紙に印刷して、紛失しない安全な場所に保管するか、1 Password 等で暗号化してクラウド上に保存してください。
 
@@ -29,9 +39,9 @@ View Recovery Codes をクリックして、手元に保存されているリカ
 
 Fallback SMS number に自分の携帯の番号が表示されているかどうかを確認してください。
 
-表示されていない場合は、登録してください。
+<img alt="image" src="https://user-images.githubusercontent.com/11028/60861723-4e890300-a256-11e9-98e2-315d70ab1144.png">
 
-![20170418130639](https://cloud.githubusercontent.com/assets/11028/25114701/9bd10608-243b-11e7-955a-2eb160d166a0.png)
+表示されていない場合は、登録してください。
 
  * Phone Number には `0` から始まる電話番号を入力してください
  * 入力してもメッセージが送られてこない場合、携帯キャリアの制限がかかっていないかご確認ください
@@ -44,6 +54,8 @@ Fallback SMS number に自分の携帯の番号が表示されているかどう
 👇 携帯に6桁の番号が送られてくるので、入力します。
 
 ![20170418130708](https://cloud.githubusercontent.com/assets/11028/25114713/a9fd99a8-243b-11e7-82d2-d4578f18e316.png)
+
+**もし携帯の番号を変えた場合は、忘れずに認証し直してください。**
 
 ## 4. リカバリコードが保存済み、SMS に携帯の番号を登録済みになったら
 
