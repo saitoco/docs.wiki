@@ -2,7 +2,7 @@
 
 At first, please read [this document](https://github.com/saitoco/docs/wiki/MFACommon) for the general story of MFA / Two-factor authentication.
 
-The official document is here. (TOTP mobile app)
+The official document is here.
 
  * https://help.github.com/en/articles/configuring-two-factor-authentication
 
