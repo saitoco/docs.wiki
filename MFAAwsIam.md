@@ -28,22 +28,29 @@ IAM には以下のような画面からログインします。お知らせし�
 
 ID と パスワードで AWS にログインします。
 
-画面左上の **サービス** をクリックし、 **IAM** をクリックしてください。
-![image](https://user-images.githubusercontent.com/11028/29667144-4cb3d6be-8916-11e7-8d96-c3667646ac38.png)
+👇 画面左上の自分のユーザ名をクリックし、 「マイセキュリティ資格情報」をクリックします。
+<img alt="image" src="https://user-images.githubusercontent.com/11028/64907099-40a99f80-d729-11e9-851f-17eb6f9526fa.png">
 
-**ユーザ＞自分のユーザ名**をクリック
-![image](https://user-images.githubusercontent.com/11028/29667027-d078edfa-8915-11e7-9549-ed02d0420b84.png)
 
-**認証情報＞MFA デバイスの割り当て**をクリック
-![image](https://user-images.githubusercontent.com/11028/27170723-e019ffe6-51e9-11e7-8dc6-ce6846f23b6a.png)
+👇 「MFA デバイスの割り当て」をクリックします。
+<img alt="image" src="https://user-images.githubusercontent.com/11028/64907114-6c2c8a00-d729-11e9-8795-80bd3a8a590f.png">
 
-**仮想 MFA デバイス**を選択
-![shot 255](https://cloud.githubusercontent.com/assets/11028/18192753/ede7e430-7111-11e6-8bc3-7b5afe583ecc.png)
 
-お手元のスマホで Authy を開き、 QR コードを読み取り。表示された数字を認証コード1に入力。**Authy の数字が変わるのを待って**、もう1つ別の数字を認証コード2に入力。
-![shot 255](https://cloud.githubusercontent.com/assets/11028/18192704/8f0beaba-7111-11e6-88cc-1c9f30172655.png)
+👇 「仮想 MFA デバイス」を選んで「続行」をクリックします。
+<img alt="image" src="https://user-images.githubusercontent.com/11028/64907125-91b99380-d729-11e9-9b92-2dfeb0b48d9b.png">
 
-仮装MFA デバイスの有効化をクリック。
+
+👇 以下の画面が表示されます。
+<img alt="image" src="https://user-images.githubusercontent.com/11028/64907191-2f14c780-d72a-11e9-8619-a0f94f88c120.png">
+
+👆 次の手順で MFA を有効化します。
+
+ 1. 「QR コードの表示」をクリック
+ 2. お手元のスマホで Authy を開き、 QR コードを読み取り
+ 3. 表示された数字を認証コード1に入力
+ 4. Authy のカウントダウンが 0 になるまで待つと、数字が変わります
+ 5. 新しく表示された数字を認証コード2に入力。
+ 6. 「MFAの割り当て」をクリック
 
 一旦サインアウトして、
 
