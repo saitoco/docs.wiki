@@ -2,9 +2,9 @@
 
 👉 [Japanese Version](https://github.com/saitoco/docs/wiki/MFAGitHubCheck)
 
-If you lose, break, or renew your cell phone with two-level authentication set, you will never be able to log in to GitHub again. You can avoid such a situation by following the steps below.
+If you lose, break, or renew your cell phone with two-factor authentication set, you will never be able to log in to GitHub again. You can avoid such a situation by following the steps below.
 
-Please read [here](https://github.com/saitoco/docs/wiki/MFACommonEN) for basic matters such as applications used in 2-step authentication. If you have not set up two-level authentication on GitHub yet, please set it by the procedure of [here](https://github.com/saitoco/docs/wiki/MFAGitHubEN).
+Please read [here](https://github.com/saitoco/docs/wiki/MFACommonEN) for basic matters such as applications used in two-factor authentication. If you have not set up two-factor authentication on GitHub yet, please set it by the procedure of [here](https://github.com/saitoco/docs/wiki/MFAGitHubEN).
 
 Then please check the following.
 
@@ -39,7 +39,7 @@ If you do not know where you saved it, please regenerate it with Generate new re
 
 ## 3. Confirm the number for SMS
 
-Please check if your mobile number is displayed in Fallback SMS number.
+Please check if your mobile number is displayed in the Fallback SMS number.
 
 <img alt="image" src="https://user-images.githubusercontent.com/11028/60861723-4e890300-a256-11e9-98e2-315d70ab1144.png">
 
