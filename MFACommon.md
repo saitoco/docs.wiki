@@ -1,4 +1,4 @@
-# MFA / 2段階認証の設定手順
+# MFA / 2要素認証の設定手順
 
 👉 [English Version](https://github.com/saitoco/docs/wiki/MFACommonEN)
 
