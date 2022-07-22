@@ -14,9 +14,9 @@
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/11028/180389737-ae704064-a9ed-4da9-8500-7e3c6ed13fef.png">
 
-👇 Setup using an app をクリック。
+👇 `Setup using an app` を選んで、`Continue` をクリック
 
-![20170421130249](https://cloud.githubusercontent.com/assets/11028/25262626/308290d2-2694-11e7-9ba3-90de1f20f21c.png)
+<img width="396" alt="image" src="https://user-images.githubusercontent.com/11028/180391443-3efe15e8-9be1-474b-9541-8a3a012e0515.png">
 
 👇 アプリ (Authy) で QR コードを読み込んで、6 桁の数字を入力。
 
