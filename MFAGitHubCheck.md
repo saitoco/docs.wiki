@@ -45,7 +45,8 @@ Fallback SMS number に自分の携帯の番号が表示されているかどう
 
 表示されていない場合は、登録してください。
 
- * Phone Number には `0` から始まる電話番号を入力してください
+<img width="405" alt="image" src="https://user-images.githubusercontent.com/11028/180394307-5e35f12b-e769-46d1-842f-91e8b11483e0.png">
+
  * 入力してもメッセージが送られてこない場合、携帯キャリアの制限がかかっていないかご確認ください
    * http://www.softbank.jp/mobile/support/antispam/settings/indivisual/fromoversea/
    * https://www.au.com/support/service/mobile/trouble/forestalling/mail/sms-spam/
