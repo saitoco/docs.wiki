@@ -10,7 +10,7 @@
 
 <img width="500" src="https://cloud.githubusercontent.com/assets/11028/25114002/48867e24-2436-11e7-9d7e-c28d36634d85.png">
 
-👇 `Password & Authentication` をクリック。 `Setup two-factor authentication` をクリック。
+👇 `Password & Authentication` をクリック。 `Enable two-factor authentication` をクリック。
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/11028/180389737-ae704064-a9ed-4da9-8500-7e3c6ed13fef.png">
 
