@@ -26,6 +26,8 @@
 
 <img width="410" alt="image" src="https://user-images.githubusercontent.com/11028/180392205-b90313a4-03e4-4252-8178-3e9d7811642a.png">
 
+保存が完了したら、`I have saved my recovery codes` をクリックします。
+
 続いて、[SMS の設定](https://github.com/saitoco/docs/wiki/MFAGitHubCheck) を行います。以下のページから「SMS の番号を確認する」の手順を実行してください。
 
  * https://github.com/saitoco/docs/wiki/MFAGitHubCheck
