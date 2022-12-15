@@ -30,19 +30,16 @@ IAM には以下のような画面からログインします。お知らせし�
 
 ID と パスワードで AWS にログインします。
 
-👇 画面左上の自分のユーザ名をクリックし、 「マイセキュリティ資格情報」をクリックします。
-<img alt="image" src="https://user-images.githubusercontent.com/11028/64907099-40a99f80-d729-11e9-851f-17eb6f9526fa.png">
+👇 画面右上の自分のユーザ名をクリックし、 「セキュリティ認証情報」をクリックします。<br>
+<img alt="image" src="https://user-images.githubusercontent.com/11028/207848480-673765d9-30a5-4582-bed8-e3e67fe957e7.png">
 
+👇 「MFA デバイスの割り当て」をクリックします。<br>
+<img width="277" alt="image" src="https://user-images.githubusercontent.com/11028/207848912-ae0cea1a-c4ea-4ff6-9548-3483e7edb3d1.png">
 
-👇 「MFA デバイスの割り当て」をクリックします。
-<img alt="image" src="https://user-images.githubusercontent.com/11028/64907114-6c2c8a00-d729-11e9-8795-80bd3a8a590f.png">
+👇 「デバイス名」にはログイン時のユーザ名を入力してください。認証アプリケーションを選択して「次へ」をクリックします。<br>
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/11028/207849145-12765655-6746-4aa3-8aa6-112c3995f434.png">
 
-
-👇 「仮想 MFA デバイス」を選んで「続行」をクリックします。
-<img alt="image" src="https://user-images.githubusercontent.com/11028/64907125-91b99380-d729-11e9-9b92-2dfeb0b48d9b.png">
-
-
-👇 以下の画面が表示されます。
+👇 以下のような画面が表示されます。<br>
 <img alt="image" src="https://user-images.githubusercontent.com/11028/64907191-2f14c780-d72a-11e9-8619-a0f94f88c120.png">
 
 👆 次の手順で MFA を有効化します。
