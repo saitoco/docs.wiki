@@ -2,7 +2,7 @@
 
 👉 [English Version](https://github.com/saitoco/docs/wiki/MFACommonEN)
 
-MFA は Multi Factor Authentication の略で、多要素認証、2要素認証などとも呼ばれます。
+MFA は Multi Factor Authentication の略で、多要素認証、2要素認証、2FA などとも呼ばれます。
 
 通常の ID とパスワードに加えて、携帯電話に表示される6桁の番号で認証します。携帯を持っていることが、その人本人であることの証明になります。
 
