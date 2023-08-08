@@ -37,8 +37,7 @@ Authy は Authy 用のパスワードと電話番号を使って、設定のリ�
 
 👇 バックアップをオンにしてください。
 
-<img src="https://github.com/saitoco/docs/assets/11028/345b5a39-a9fa-44c2-b6a4-9f553c2befa2" width="300">
-
+<img src="https://github.com/saitoco/docs/assets/11028/638fbaf2-1692-4e29-8bfd-cfb8e4907540" width="300">
 
 👇 マルチデバイスをオンにしてください。新しい携帯に引き継ぐ際に、ここにデバイスが追加されます。古い携帯、使っていないデバイスは消してください。
 
