@@ -14,7 +14,7 @@
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/11028/180389737-ae704064-a9ed-4da9-8500-7e3c6ed13fef.png">
 
-👇 アプリ (Authy) で QR コードを読み込んで、6 桁の数字を入力。
+👇 スマホで Authy を起動します。Add Account をタップし、QR コードを読み込んで、表示された 6 桁の数字を入力。
 
 ![20170421130436](https://cloud.githubusercontent.com/assets/11028/25262625/3077d944-2694-11e7-8305-743155d36a03.png)
 
