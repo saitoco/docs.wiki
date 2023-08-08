@@ -18,20 +18,21 @@ https://github.com/settings/security
 
 少し下にスクロールして、Two-factor authentication を見てください。
 
-<img alt="image" src="https://user-images.githubusercontent.com/11028/60861222-9f97f780-a254-11e9-8250-134f2cb3d084.png">
-
-もし、Two-factor authentication の横に Enabled と表示されていない場合は、[こちらの文書](https://github.com/saitoco/docs/wiki/MFAGitHub)を読んでセットアップを行ってください。
+<img width="829" alt="image" src="https://github.com/saitoco/docs/assets/11028/027eb51f-af57-4833-8c29-8dc721103c58">
 
 ## 2. Authenticator app が Configured になっているのを確認
 
-<img alt="image" src="https://user-images.githubusercontent.com/11028/60861320-fdc4da80-a254-11e9-829a-505ad70b19fa.png">
+Two-factor authentication の横に Enabled という緑のボタンが表示されていることを確認してください。
+また、Authenticator app の横に Configured と表示されているのを確認してください。
 
-Configured と表示されていない場合は、[こちらの文書](https://github.com/saitoco/docs/wiki/MFAGitHub)を読んでセットアップを行ってください。
+表示されていない場合は、[こちらの文書](https://github.com/saitoco/docs/wiki/MFAGitHub)を読んで 2FA の設定を行ってください。
 
 ## 3. Recovery codes が保存された値と一致するのを確認
 
-Recovery Codes の横の Shows をクリックして、リカバリーコードを表示します。
-<img alt="image" src="https://user-images.githubusercontent.com/11028/60861575-dd495000-a255-11e9-83eb-eeeef4924aa8.png">
+Recovery Codes の横の View をクリックして、リカバリーコードを表示します。
+<img width="801" alt="image" src="https://github.com/saitoco/docs/assets/11028/1e4403e5-655e-4591-9798-fde17a5d338e">
+
+
 
 表示された値が、手元に保存されている値と一致しているのを確認してください。
 
