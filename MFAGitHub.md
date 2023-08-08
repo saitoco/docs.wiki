@@ -1,8 +1,8 @@
-# GitHub 二要素認証 (MFA) の設定手順
+# GitHub 2要素認証 (2FA) の設定手順
 
 👉 [English Version](https://github.com/saitoco/docs/wiki/MFAGitHubEN)
 
-MFAの一般的な話は[こちら](https://github.com/saitoco/docs/wiki/MFACommon)を参照してください。
+2FA の一般的な話は[こちら](https://github.com/saitoco/docs/wiki/MFACommon)を参照してください。
 
 ## 1. "Two-factor authentication" の設定画面を開く
 
