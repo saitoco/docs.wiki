@@ -32,21 +32,19 @@ Two-factor authentication の横に Enabled という緑のボタンが表示さ
 Recovery Codes の横の View をクリックして、リカバリーコードを表示します。
 <img width="801" alt="image" src="https://github.com/saitoco/docs/assets/11028/1e4403e5-655e-4591-9798-fde17a5d338e">
 
-
-
 表示された値が、手元に保存されている値と一致しているのを確認してください。
 
 もし、どこに保存したかわからない場合は、 Generate new recovery codes で再生成し、再生成した旨と日付のメモと一緒に改めて保存し直してください。紙に印刷して、紛失しない安全な場所に保管するのがおすすめです。1 Password 等のパスワードマネージャに保存することもできますが、GitHub のパスワードと同じ場所に保存するのは避けてください。
 
 ## 3. SMS 用の番号を確認する
 
-Fallback SMS number に自分の携帯の番号が表示されているかどうかを確認してください。
+SMS/Text message に自分の携帯の番号が表示されているかどうかを確認してください。
 
-<img alt="image" src="https://user-images.githubusercontent.com/11028/60861723-4e890300-a256-11e9-98e2-315d70ab1144.png">
+<img width="798" alt="image" src="https://github.com/saitoco/docs/assets/11028/b7e5164e-34b8-49ac-a00c-b1e7543280c0">
 
 表示されていない場合は、登録してください。
 
-<img width="405" alt="image" src="https://user-images.githubusercontent.com/11028/180394307-5e35f12b-e769-46d1-842f-91e8b11483e0.png">
+<img width="740" alt="image" src="https://github.com/saitoco/docs/assets/11028/1dbbde0d-76be-4181-b82c-b8b7f4b8d50d">
 
  * 入力してもメッセージが送られてこない場合、携帯キャリアの制限がかかっていないかご確認ください
    * http://www.softbank.jp/mobile/support/antispam/settings/indivisual/fromoversea/
