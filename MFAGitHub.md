@@ -1,4 +1,4 @@
-# GitHub 多要素認証 (MFA) の設定手順
+# GitHub 二要素認証 (MFA) の設定手順
 
 👉 [English Version](https://github.com/saitoco/docs/wiki/MFAGitHubEN)
 
