@@ -5,10 +5,10 @@
 
 ## 1. "Two-factor authentication" の設定画面を開く
 
-👇 右上のアイコンから `Settings` をクリック。
+👇 右上のアイコンからメニューを開いて `Settings` をクリックします。
 
+<img width="400" alt="image" src="https://github.com/saitoco/docs/assets/11028/409a735a-0fe0-4bf8-8b34-d6f619eecd23">
 
-<img width="500" src="https://cloud.githubusercontent.com/assets/11028/25114002/48867e24-2436-11e7-9d7e-c28d36634d85.png">
 
 👇 `Password & Authentication` をクリック。 `Enable two-factor authentication` をクリック。
 
