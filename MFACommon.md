@@ -21,6 +21,8 @@ MFA 用のアプリを入れます。基本的には Authy を使ってくださ
 
  * https://www.authy.com/
 
+![image](https://github.com/saitoco/docs/assets/11028/23b9f6b9-d184-47c4-986d-7949a4256b4f)
+
 インストール手順は以下を参照してください。
 
  * http://dev.classmethod.jp/cloud/aws/authy/
