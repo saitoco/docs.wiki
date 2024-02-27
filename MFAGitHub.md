@@ -22,9 +22,12 @@
 
 <img src="https://github.com/saitoco/docs/assets/11028/9caaa613-41c9-4764-b363-01aacab5d707" width="400">
 
-👇 リカバリコードが表示されるので、紙に印刷して安全な場所に保存するか、1Password 等で暗号化してクラウド上に保存してください。このリカバリーコードは、携帯を買い換えたり紛失した時に必要です。
+👇 リカバリコードが表示されるので、紙に印刷して安全な場所に保存するか、1Password 等で暗号化してクラウド上に保存してください。
 
 <img width="410" alt="image" src="https://user-images.githubusercontent.com/11028/180392205-b90313a4-03e4-4252-8178-3e9d7811642a.png">
+
+> [!IMPORTANT]
+> このリカバリーコードは、携帯を買い換えたり紛失した時に必要になります。大切に保管してください。
 
 保存が完了したら、`I have saved my recovery codes` をクリックします。
 
