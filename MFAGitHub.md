@@ -5,18 +5,22 @@
 
 ## 1. "Two-factor authentication" の設定画面を開く
 
-👇 右上のアイコンからメニューを開いて `Settings` をクリックします。
+👇 **パソコンで** GitHub にログインします。右上のアイコンからメニューを開いて `Settings` をクリックします。
 
 <img width="400" alt="image" src="https://github.com/saitoco/docs/assets/11028/409a735a-0fe0-4bf8-8b34-d6f619eecd23">
 
 
-👇 `Password & Authentication` をクリック。 `Enable two-factor authentication` をクリック。
+👇 `Password & Authentication` をクリック。 `Enable two-factor authentication` をクリックします。
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/11028/180389737-ae704064-a9ed-4da9-8500-7e3c6ed13fef.png">
 
-👇 スマホで Authy を起動します。Add Account をタップし、QR コードを読み込んで、表示された 6 桁の数字を入力。
+👇 スマホで Authy を起動して、Add Account をタップします。
 
-![20170421130436](https://cloud.githubusercontent.com/assets/11028/25262625/3077d944-2694-11e7-8305-743155d36a03.png)
+<img src="https://github.com/saitoco/docs/assets/11028/f3f4aaad-a2a2-483d-bb73-3bb2ffec8e91" width="300">
+
+👇 パソコンの画面に表示されている QR コードをスマホで読み込みます。スマホに表示された 6 桁の数字を下の欄に入力します。
+
+<img src="https://github.com/saitoco/docs/assets/11028/9caaa613-41c9-4764-b363-01aacab5d707" width="400">
 
 👇 リカバリコードが表示されるので、紙に印刷して安全な場所に保存するか、1Password 等で暗号化してクラウド上に保存してください。このリカバリーコードは、携帯を買い換えたり紛失した時に必要です。
 
