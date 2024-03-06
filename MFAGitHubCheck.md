@@ -51,6 +51,12 @@ SMS/Text message に自分の携帯の番号が表示されているかどうか
 
 <img width="740" alt="image" src="https://github.com/saitoco/docs/assets/11028/1dbbde0d-76be-4181-b82c-b8b7f4b8d50d">
 
+人間が操作していることを確認するため、以下のようなクイズが表示される場合があります。指がさしているのと同じ向きになるようにオブジェクトを回転させます。
+
+<img width="719" alt="image" src="https://github.com/saitoco/docs/assets/11028/99f79697-9c5e-4400-9e9f-36b622a85421">
+
+
+
  * 入力してもメッセージが送られてこない場合、携帯キャリアの制限がかかっていないかご確認ください
    * http://www.softbank.jp/mobile/support/antispam/settings/indivisual/fromoversea/
    * https://www.au.com/support/service/mobile/trouble/forestalling/mail/sms-spam/
