@@ -2,11 +2,9 @@
 
 👉 [English Version](https://github.com/saitoco/docs/wiki/MFAGitHubCheckEN)
 
-2要素認証を設定した状態で、**携帯をなくしたり、壊したり、買い換えた場合**、二度と GitHub にログインできなくなります。以下の手順でそのような事態を避けることができます。**必ず、今すぐ確認してください**。
+2要素認証を設定した状態で、**携帯をなくしたり、壊したり、買い換えた場合**、二度と GitHub にログインできなくなります。以下の手順でそのような事態を避けることができます。必ずご確認ください。
 
-2要素認証で使用するアプリケーションなど、基本的な事柄については、[こちら](https://github.com/saitoco/docs/wiki/MFACommon)をお読みください。特に理由がなければ、2要素認証には Authy をお使いください。まだ GitHub に2要素認証を設定していない場合は、[こちら](https://github.com/saitoco/docs/wiki/MFAGitHub) の手順で設定してください。
-
-その後、以下のご確認をお願いします。
+まだ GitHub に2要素認証を設定していない場合は、[こちら](https://github.com/saitoco/docs/wiki/MFAGitHub) の手順で設定してください。その後、以下のご確認をお願いします。
 
 **確認が終わるまでは、GitHub からログアウトしないでください。**
 
@@ -29,12 +27,19 @@ Two-factor authentication の横に Enabled という緑のボタンが表示さ
 
 ## 3. Recovery codes が保存された値と一致するのを確認
 
-Recovery Codes の横の View をクリックして、リカバリーコードを表示します。
+Recovery Codes の横の View をクリックします。
+
 <img width="801" alt="image" src="https://github.com/saitoco/docs/assets/11028/1e4403e5-655e-4591-9798-fde17a5d338e">
 
-表示された値が、手元に保存されている値と一致しているのを確認してください。
+6桁の番号入力を求められるので、スマホの Authy を開いて、表示されている番号を入力してください。
 
-もし、どこに保存したかわからない場合は、 Generate new recovery codes で再生成し、再生成した旨と日付のメモと一緒に改めて保存し直してください。紙に印刷して、紛失しない安全な場所に保管するのがおすすめです。1 Password 等のパスワードマネージャに保存することもできますが、GitHub のパスワードと同じ場所に保存するのは避けてください。
+<img width="321" alt="image" src="https://github.com/saitoco/docs/assets/11028/7bff175f-0a18-46c9-90bf-0ff119a792cc">
+
+正しく入力できていれば、リカバリコードが表示されます。表示されたリカバリコードが、お手元に保存されているコード (印刷した紙) と一致しているのを確認してください。
+
+<img width="576" alt="image" src="https://github.com/saitoco/docs/assets/11028/1e402cf3-8d92-44f8-93d8-2e242e10afd3">
+
+もし、どこに保存したかわからない場合は、 Generate new recovery codes で再生成し、再生成した旨と日付を書いたメモと一緒に改めて保存し直してください。紙に印刷して、紛失しない安全な場所に保管するのがおすすめです。
 
 ## 3. SMS 用の番号を確認する
 
