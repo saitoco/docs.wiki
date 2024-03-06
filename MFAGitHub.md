@@ -14,7 +14,7 @@
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/11028/180389737-ae704064-a9ed-4da9-8500-7e3c6ed13fef.png">
 
-## 2. スマホの Authy で QR コードを読み込む
+## 2. Authy で QR コードを読み込む
 
 👇 スマホで Authy を起動して、Add Account をタップします。
 
