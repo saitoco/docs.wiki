@@ -14,6 +14,8 @@
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/11028/180389737-ae704064-a9ed-4da9-8500-7e3c6ed13fef.png">
 
+## 2. スマホの Authy で QR コードを読み込む
+
 👇 スマホで Authy を起動して、Add Account をタップします。
 
 <img src="https://github.com/saitoco/docs/assets/11028/f3f4aaad-a2a2-483d-bb73-3bb2ffec8e91" width="300">
@@ -21,6 +23,8 @@
 👇 パソコンの画面に表示されている QR コードをスマホで読み込みます。スマホに表示された 6 桁の数字を下の欄に入力します。
 
 <img src="https://github.com/saitoco/docs/assets/11028/9caaa613-41c9-4764-b363-01aacab5d707" width="400">
+
+## 3. リカバリコードを保存する
 
 👇 リカバリコードが表示されるので、紙に印刷して安全な場所に保存するか、1Password 等で暗号化してクラウド上に保存してください。
 
@@ -30,6 +34,8 @@
 > このリカバリーコードは、携帯を買い換えたり紛失した時に必要になります。大切に保管してください。
 
 保存が完了したら、`I have saved my recovery codes` をクリックします。
+
+## 4. SMS 設定
 
 続いて、[SMS の設定](https://github.com/saitoco/docs/wiki/MFAGitHubCheck) を行います。以下の手順に従い、設定を行ってください。
 
