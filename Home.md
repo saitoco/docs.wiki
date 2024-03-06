@@ -1,4 +1,4 @@
-## 二段階認証
+## 2要素認証
 
  * [サービス共通の設定](MFACommon)
    * [GitHub](MFAGitHub)
