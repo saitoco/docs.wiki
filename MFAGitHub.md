@@ -1,7 +1,7 @@
 # GitHub 2要素認証 (2FA) の設定手順
 
- * この手順を実行する前に、[2FA についての説明](https://github.com/saitoco/docs/wiki/MFACommon)をお読みください
- * 👉 [English Version](https://github.com/saitoco/docs/wiki/MFAGitHubEN)
+ * この手順を実行する前に、[2FA についての説明](https://github.com/saitoco/docs/wiki/MFACommon) をお読みいただき、Authy のインストールを完了させてください
+ * 👉 [English Version](https://github.com/saitoco/docs/wiki/MFAGitHubEN) (old)
 
 ## 1. "Two-factor authentication" の設定画面を開く
 
@@ -31,6 +31,6 @@
 
 保存が完了したら、`I have saved my recovery codes` をクリックします。
 
-続いて、[SMS の設定](https://github.com/saitoco/docs/wiki/MFAGitHubCheck) を行います。以下のページから「SMS の番号を確認する」の手順を実行してください。
+続いて、[SMS の設定](https://github.com/saitoco/docs/wiki/MFAGitHubCheck) を行います。以下の手順に従い、設定を行ってください。
 
  * https://github.com/saitoco/docs/wiki/MFAGitHubCheck
