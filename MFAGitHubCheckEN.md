@@ -1,4 +1,4 @@
-# GitHub's two-step certification
+# GitHub two-factor authentication verification
 
 👉 [Japanese Version](https://github.com/saitoco/docs/wiki/MFAGitHubCheck)
 
@@ -20,24 +20,24 @@ Scroll down a bit and see the "Two-factor authentication" part.
 
 <img alt="image" src="https://user-images.githubusercontent.com/11028/60861222-9f97f780-a254-11e9-8250-134f2cb3d084.png">
 
-If "Enabled" button is not displayed next to "Two-factor authentication", please read [this document](https://github.com/saitoco/docs/wiki/MFAGitHub) and set it up.
+If "Enabled" button is not displayed next to "Two-factor authentication", please read [this document](https://github.com/saitoco/docs/wiki/MFAGitHubEn) and set it up.
 
 ## 2. Confirm Authenticator app is Configured
 
 <img alt="image" src="https://user-images.githubusercontent.com/11028/60861320-fdc4da80-a254-11e9-829a-505ad70b19fa.png">
 
-If it does not show "Configured", please read [this document](https://github.com/saitoco/docs/wiki/MFAGitHub) and set it up.
+If it does not show "Configured", please read [this document](https://github.com/saitoco/docs/wiki/MFAGitHubEn) and set it up.
 
 ## 3. Confirm that Recovery codes match saved values
 
-Click Shows next to Recovery Codes to view the recovery codes.
+Click `Show next to Recovery Codes` to view the recovery codes.
 <img alt = "image" src = "https://user-images.githubusercontent.com/11028/60861575-dd495000-a255-11e9-83eb-eeeef4924aa8.png">
 
 Make sure that the displayed value matches the values you've kept.
 
 If you do not know where you saved it, please regenerate it with Generate new recovery codes, and save it again together with a note that it has been regenerated and a date. Print it on paper and store it in a safe place where it will not be lost, or encrypt it using an application like 1Password and save it on the cloud.
 
-## 3. Confirm the number for SMS
+## 4. Confirm the number for SMS
 
 Please check if your mobile number is displayed in the Fallback SMS number.
 
@@ -51,7 +51,7 @@ If it is not displayed, please register.
 
 **If you change your mobile number, be sure to re-authenticate.**
 
-## 4. Once the recovery code has been saved and you have registered your mobile number in SMS
+## 5. Once the recovery code has been saved and you have registered your mobile number in SMS
 
 Now you can log in again when you lose or replace your phone.
 
