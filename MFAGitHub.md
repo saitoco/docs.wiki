@@ -1,7 +1,7 @@
 # GitHub 2要素認証 (2FA) の設定手順
 
  * この手順を実行する前に、[2FA についての説明](https://github.com/saitoco/docs/wiki/MFACommon) をお読みいただき、Authy のインストールを完了させてください
- * 👉 [English Version](https://github.com/saitoco/docs/wiki/MFAGitHubEN) (old)
+ * 👉 [English Version](https://github.com/saitoco/docs/wiki/MFAGitHubEN)
 
 ## 1. "Two-factor authentication" の設定画面を開く
 
