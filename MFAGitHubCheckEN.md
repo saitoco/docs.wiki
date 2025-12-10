@@ -30,7 +30,7 @@ If it does not show "Configured", please read [this document](https://github.com
 
 ## 3. Confirm that Recovery codes match saved values
 
-Click `Show next to Recovery Codes` to view the recovery codes.
+Click `Show` next to Recovery Codes to view the recovery codes.
 <img alt = "image" src = "https://user-images.githubusercontent.com/11028/60861575-dd495000-a255-11e9-83eb-eeeef4924aa8.png">
 
 Make sure that the displayed value matches the values you've kept.
