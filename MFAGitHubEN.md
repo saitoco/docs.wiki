@@ -19,9 +19,9 @@ The official GitHub document is [here](https://help.github.com/en/articles/confi
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/11028/180389737-ae704064-a9ed-4da9-8500-7e3c6ed13fef.png">
 
-## 2. Authy で QR コードを読み込む
+## 2. Load the QR code with Authy
 
-👇 スマホで Authy を起動して、Add Account をタップします。
+👇 Launch Authy on your smartphone and tap "Add Account".
 
 <img src="https://github.com/saitoco/docs/assets/11028/f3f4aaad-a2a2-483d-bb73-3bb2ffec8e91" width="300">
 
@@ -35,7 +35,7 @@ The official GitHub document is [here](https://help.github.com/en/articles/confi
 
 <img width="410" alt="image" src="https://user-images.githubusercontent.com/11028/180392205-b90313a4-03e4-4252-8178-3e9d7811642a.png">
 
-保存が完了したら、`I have saved my recovery codes` をクリックします。
+Once you have saved it, click `I have saved my recovery codes`.
 
 ## 4. SMS 設定
 
