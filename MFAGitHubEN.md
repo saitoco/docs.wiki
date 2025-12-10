@@ -25,13 +25,13 @@ The official GitHub document is [here](https://help.github.com/en/articles/confi
 
 <img src="https://github.com/saitoco/docs/assets/11028/f3f4aaad-a2a2-483d-bb73-3bb2ffec8e91" width="300">
 
-👇 パソコンの画面に表示されている QR コードをスマホで読み込みます。スマホに表示された 6 桁の数字を下の欄に入力します。
+👇 Load the QR code with the app (Authy) and enter a 6 digit number.
 
 <img src="https://github.com/saitoco/docs/assets/11028/9caaa613-41c9-4764-b363-01aacab5d707" width="400">
 
-## 3. リカバリコードを保存する
+## 3. Save the recovery code
 
-👇 リカバリコードが表示されるので、紙に印刷して安全な場所に保存するか、1Password 等で暗号化してクラウド上に保存してください。
+👇 The recovery code will be displayed, so please print it on paper and save it in a safe place, or encrypt it with 1Password etc. and save it in the cloud.
 
 <img width="410" alt="image" src="https://user-images.githubusercontent.com/11028/180392205-b90313a4-03e4-4252-8178-3e9d7811642a.png">
 
@@ -39,38 +39,6 @@ The official GitHub document is [here](https://help.github.com/en/articles/confi
 
 ## 4. SMS 設定
 
-続いて、[SMS の設定](https://github.com/saitoco/docs/wiki/MFAGitHubCheckEn) を行います。以下の手順に従い、設定を行ってください。
-
- * https://github.com/saitoco/docs/wiki/MFAGitHubCheckEn
-
-
-
-
----
-
-
-
-Settings Click Settings from the upper right icon.
-
-![20170418125350](https://cloud.githubusercontent.com/assets/11028/25114002/48867e24-2436-11e7-9d7e-c28d36634d85.png)
-
-👇 Click on Security. Click on Setup two-factor authentication.
-
-![20170421130124](https://cloud.githubusercontent.com/assets/11028/25262627/3085e322-2694-11e7-9537-7105998852ec.png)
-
-👇 Click on Setup using an app.
-
-![20170421130249](https://cloud.githubusercontent.com/assets/11028/25262626/308290d2-2694-11e7-9ba3-90de1f20f21c.png)
-
-👇 Load the QR code with the app (Authy) and enter a 6 digit number.
-
-![20170421130436](https://cloud.githubusercontent.com/assets/11028/25262625/3077d944-2694-11e7-8305-743155d36a03.png)
-
-👇 The recovery code will be displayed, so please print it on paper and save it in a safe place, or encrypt it with 1Password etc. and save it in the cloud.
-
-![20170421130528](https://cloud.githubusercontent.com/assets/11028/25262624/306002c4-2694-11e7-8020-86cfd8b01936.png)
-
 Then, do [SMS settings](https://github.com/saitoco/docs/wiki/MFAGitHubCheckEN). Please follow the steps in "Verifying SMS Number" from the following page.
 
- * https://github.com/saitoco/docs/wiki/MFAGitHubCheckEN
-
+ * https://github.com/saitoco/docs/wiki/MFAGitHubCheckEn
