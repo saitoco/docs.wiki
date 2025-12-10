@@ -2,17 +2,28 @@
 
 👉 [Japanese Version](https://github.com/saitoco/docs/wiki/MFAGitHub)
 
-At first, please read [this document](https://github.com/saitoco/docs/wiki/MFACommon) for the general story of MFA / Two-factor authentication.
-
-The official document is [here](https://help.github.com/en/articles/configuring-two-factor-authentication). Please follow the "TOTP mobile app" instructions.
+The official document is [here](https://help.github.com/en/articles/configuring-two-factor-authentication). 
 
  * https://help.github.com/en/articles/configuring-two-factor-authentication
-
-The below is machine translated instructions. We recommend the above official instcutions.
 
 ---
 
 ## 1. Open the setting screen of "Two-factor authentication"
+
+👇 Sign in to the GitHub using **PC**. Click `Settings`.
+
+<img width="400" alt="image" src="https://github.com/saitoco/docs/assets/11028/409a735a-0fe0-4bf8-8b34-d6f619eecd23">
+
+
+👇 Click `Password & Authentication`. Click `Enable two-factor authentication`.
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/11028/180389737-ae704064-a9ed-4da9-8500-7e3c6ed13fef.png">
+
+
+
+---
+
+
 
 Settings Click Settings from the upper right icon.
 
@@ -39,17 +50,6 @@ Then, do [SMS settings](https://github.com/saitoco/docs/wiki/MFAGitHubCheckEN). 
  * https://github.com/saitoco/docs/wiki/MFAGitHubCheckEN
 
 
-
-## 1. "Two-factor authentication" の設定画面を開く
-
-👇 **パソコンで** GitHub にログインします。右上のアイコンからメニューを開いて `Settings` をクリックします。
-
-<img width="400" alt="image" src="https://github.com/saitoco/docs/assets/11028/409a735a-0fe0-4bf8-8b34-d6f619eecd23">
-
-
-👇 `Password & Authentication` をクリック。 `Enable two-factor authentication` をクリックします。
-
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/11028/180389737-ae704064-a9ed-4da9-8500-7e3c6ed13fef.png">
 
 ## 2. Authy で QR コードを読み込む
 
